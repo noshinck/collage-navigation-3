@@ -17,6 +17,7 @@ A professional, interactive campus navigation web application designed specifica
 * **Security Guard Tracking**: Students can drop "Guard" pins to notify others about security presence.
 * **Community Reports**: Share real-time updates such as crowded canteens, free library spots, or charging station availability.
 * **Live Activity Feed**: A dynamic feed displaying recent campus events and reports.
+* **Live Chat**: Built-in real-time chat allowing students to communicate instantly within the campus platform.
 
 ### 🏆 Gamification
 
@@ -38,10 +39,10 @@ A professional, interactive campus navigation web application designed specifica
 * **Styling**: Tailwind CSS
 * **Animations**: GSAP (GreenSock)
 * **Routing**: React Router
-* **Networking (optional)**: Socket.IO Client
+* **Real-Time**: Socket.IO (Live chat & updates)
 * **Build Tool**: Vite
 
-> ⚠️ Note: Backend and real-time services must be hosted separately if enabled.
+> ⚠️ Note: Real-time features like chat require a running backend server.
 
 ---
 
